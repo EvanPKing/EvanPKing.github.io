@@ -13,6 +13,8 @@
 ### **CupVoice**
 **Jun 2026 | Berkeley AI Hackathon**
 
-CupVoice is an AI-powered accessibility prototype for live sports, built from 0 to 1 in 24 hours with Raelene Chow, Aaron W., and Yiyao L. It turns fast-moving match events into clearer text, voice, and visual cues, so people who cannot fully rely on visuals or audio can follow a game.
+CupVoice is an AI-powered accessibility layer for live sports, built from 0 to 1 in 24 hours with Raelene Chow, Aaron W., and Yiyao L. It translates simulated live match events into multiple sensory formats — AI audio commentary (Claude API + Deepgram TTS), dynamic captions and event cards, and Braille-ready text sent over USB to an ESP32 Braille display — so blind, low-vision, deaf, hard-of-hearing, deafblind, and sensory-sensitive fans can follow the same game.
 
-I worked on the web prototype and frontend demo — the website flow, user interface, and demo experience — letting users choose a sport, follow simplified match updates, and see accessibility-focused outputs. The demo remained an early prototype, but we turned an idea into something people could interact with, pairing the software with a teammate's hardware concept model.
+I worked on the React web prototype and demo experience: accessibility-profile selection, sport switching, adaptive commentary cards, and the end-to-end demo flow. The prototype used simulated events rather than a real broadcast feed, but it turned a broad accessibility idea into an interactive, multi-modal demo paired with a teammate's ESP32 Braille hardware.
+
+*React · Node.js/Express · Claude API · Deepgram TTS · Web Serial API*
