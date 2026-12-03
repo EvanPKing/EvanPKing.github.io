@@ -13,8 +13,9 @@
 ### **CupVoice**
 **2026 年 6 月 | Berkeley AI Hackathon**
 
-CupVoice 是一款面向现场体育赛事的 AI 无障碍原型，与 Raelene Chow、Aaron W.、Yiyao L. 在 24 小时内从零搭建完成。它把模拟的比赛事件转化为多种感官形式——AI 音频解说（Claude API + Deepgram TTS）、动态字幕与事件卡片，以及通过 USB 发送到 ESP32 盲文点显器的盲文文本——帮助盲人/低视力、聋人/听障、盲聋、色盲及感官敏感的观众跟上同一场比赛。
-
-我主要负责 React 网页原型与演示体验：无障碍用户档案选择、运动项目切换、自适应解说卡片，以及端到端演示流程。原型使用模拟赛事事件而非真实转播信号，但把宽泛的无障碍想法变成了可交互的多模态 demo，并与队友的 ESP32 盲文硬件配合展示。
+- 与 Raelene Chow、Aaron W.、Yiyao L. 在 **24 小时**内从零搭建面向现场体育赛事的 AI 无障碍层，将模拟比赛事件转化为 **AI 音频解说**（Claude API + Deepgram TTS）、字幕、事件卡片及 **Braille 盲文 USB 输出**。
+- 设计**可切换的无障碍用户档案**，覆盖盲人/低视力、聋人/听障、盲聋、色盲及感官敏感的观众。
+- 开发 **React 网页原型与演示体验**：用户档案选择、运动项目切换、自适应解说卡片，以及端到端演示流程。
+- 与队友的 **ESP32 盲文硬件**原型联动；demo 使用**模拟赛事事件**而非真实转播信号。
 
 *React · Node.js/Express · Claude API · Deepgram TTS · Web Serial API*
