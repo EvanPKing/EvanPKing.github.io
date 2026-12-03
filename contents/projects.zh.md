@@ -19,3 +19,15 @@
 - 与队友的 **ESP32 盲文硬件**原型联动；demo 使用**模拟赛事事件**而非真实转播信号。
 
 *React · Node.js/Express · Claude API · Deepgram TTS · Web Serial API*
+
+---
+
+### **GraphCode：图原生架构 IDE**
+**2026 年 7 月 – 至今 | 开源贡献者**
+
+- 参与开发本地优先的**图原生 IDE**，将代码仓库映射为源码关联的交互式图谱，使 AI 修改限定在选中节点内、并以可审查的提案形式呈现。
+- 构建面向编码智能体的 **unified diff 解析与应用**流程，加入有界重试并加固 **Claude Code CLI** 集成。
+- 增加 **DeepSeek** 支持与托管 API 提供商的直接编辑处理，改进**自动布局**与扫描后的图谱刷新，并加固 AI 扫描 JSON 解析。
+- 实现 **Deepgram Voice Agent** 全双工语音接口与 **3D 图谱画布**，支持语音驱动的导航与布局命令。
+
+*TypeScript · React Flow · Fastify · SQLite · pnpm monorepo · Claude Code / Codex CLI*

@@ -19,3 +19,15 @@
 - Integrated with a teammate's **ESP32 Braille hardware** prototype; the demo used **simulated events** rather than a real broadcast feed.
 
 *React · Node.js/Express · Claude API · Deepgram TTS · Web Serial API*
+
+---
+
+### **GraphCode: Graph-Native Architecture IDE**
+**Jul 2026 – Present | Open-Source Contributor**
+
+- Co-developed a local-first **graph-native IDE** that maps repositories into source-linked graphs, keeping AI edits scoped to selected nodes and reviewable as proposals.
+- Built robust **unified-diff parsing and application** for coding agents, adding a bounded retry and hardening **Claude Code CLI** integration.
+- Added **DeepSeek** support and direct-edit handling for hosted API providers, improved **auto-layout** and post-scan graph refresh, and hardened AI scan-JSON parsing.
+- Implemented a **Deepgram Voice Agent** full-duplex voice interface and a **3D graph canvas** with voice-driven layout commands.
+
+*TypeScript · React Flow · Fastify · SQLite · pnpm monorepo · Claude Code / Codex CLI*
