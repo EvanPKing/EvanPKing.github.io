@@ -1,13 +1,12 @@
-### **Research on LLM-based Analysis of SDG Policies in Asia-Pacific**
-**Jul 2025 – Present | Research Project**
+### **LLM-Assisted Coding and Structural-Break Analysis of Climate Policy in Asia-Pacific**
+**Jul 2025 – Nov 2025 | Research Project**
 
-- Developed pipelines for translation, structuring, tokenization, and mapping of national policies.
-- Applied LLMs to multi-label classification and semantic disambiguation.
-- Analyzed links between energy and SDG goals.
-- Conducted automated annotation and regression analysis of SDG scores.
-- Explored RAG and open-source approaches to improve efficiency in cross-disciplinary sustainability research.
+- Built a crawler and metadata pipeline for the Asia-Pacific Energy Policy Database, assembling **~4,800 policy documents from 157 economies (1900s–2021)** and mapping them onto a **10-category, 101-indicator** energy-policy taxonomy.
+- Developed an LLM-based multilingual pipeline (Qwen3 via Ollama, DeepSeek, OpenAI-compatible APIs) for language detection, semantic chunking, and translation of non-English policy text.
+- Implemented zero-/few-shot **SDG extraction**, classifying policy passages against the **UN SDG indicator framework (A/RES/71/313)** with structured, multi-label JSON output.
+- Laid the groundwork for **policy-effect estimation**: linking coded policy instruments to structural breaks in emissions time series (difference-in-differences / `getspanel` in R) — *planned, in progress*.
 
-*Python · Retrieval-Augmented Generation (RAG)*
+*Python · LLMs (Qwen3, DeepSeek) · multilingual NLP · scikit-learn-style pipelines*
 
 ---
 
