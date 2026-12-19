@@ -107,6 +107,12 @@ function applyStaticText(lang) {
         toggle.setAttribute('aria-label', dict.switchTitle)
     }
 
+    // Point the CV link at the CV in the current language.
+    const cvLink = document.querySelector('[data-i18n="nav.cv"]')
+    if (cvLink) {
+        cvLink.setAttribute('href', lang === 'zh' ? 'static/assets/cv/cv-zh.pdf' : 'static/assets/cv/cv-en.pdf')
+    }
+
     updateThemeButton()
 }
 
